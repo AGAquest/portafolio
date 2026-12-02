@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://agaquest.github.io/Portafolio/"><img src="https://img.shields.io/badge/Ver_sitio-00FF88?style=for-the-badge&logoColor=0A0F0F&labelColor=0A0F0F&color=00FF88" alt="Ver sitio"></a>
+  <a href="https://agaquest.github.io/portafolio/"><img src="https://img.shields.io/badge/Ver_sitio-00FF88?style=for-the-badge&logoColor=0A0F0F&labelColor=0A0F0F&color=00FF88" alt="Ver sitio"></a>
   <a href="https://www.linkedin.com/in/alejandro-gonzalez-veliz-2647b3326/"><img src="https://img.shields.io/badge/LinkedIn-0A0F0F?style=for-the-badge&logoColor=00FF88" alt="LinkedIn"></a>
   <a href="mailto:alejandro.aquest@gmail.com"><img src="https://img.shields.io/badge/Correo-0A0F0F?style=for-the-badge&logo=gmail&logoColor=00FF88" alt="Correo"></a>
 </p>
