@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alejandro González Veliz | AGV · Full Stack Developer</title>
+
+  <meta name="description" content="Portafolio de Alejandro González Veliz (AGV): Full Stack Developer y Analista Programador titulado, estudiante de último año de Ingeniería en Informática. Python (Django, FastAPI), PostgreSQL, Docker, Linux, React, Flutter, arquitectura cloud en AWS e IA aplicada. Valparaíso, Chile.">
+  <meta name="theme-color" content="#0A0F0F">
+
+  <!-- Open Graph: vista previa al compartir el enlace -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://agaquest.github.io/Portafolio/">
+  <meta property="og:title" content="AGV · Alejandro González Veliz">
+  <meta property="og:description" content="Full Stack Developer · Analista Programador · Arquitectura Cloud. Python, Django, FastAPI, PostgreSQL, Docker y AWS desde Valparaíso.">
+  <meta property="og:image" content="https://agaquest.github.io/Portafolio/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================================================================
+       SPRITE: símbolos vectoriales reutilizados en toda la página
+       =================================================================== -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="agv-metal" x1="0" y1="0" x2="0.35" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset=".38" stop-color="#E8ECEF"/>
+      <stop offset=".52" stop-color="#A7B0B7"/>
+      <stop offset=".62" stop-color="#D9DEE2"/>
+      <stop offset="1" stop-color="#8E979E"/>
+    </linearGradient>
+    <filter id="agv-brillo" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    </defs>
+    <defs><linearGradient id="spr-ab" x1="0" y1="130" x2="0" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset=".55" stop-color="#4FD06B"/><stop offset="1" stop-color="#34AE55"/></linearGradient><radialGradient id="spr-af" cx="440" cy="260" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".95" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="spr-am" maskUnits="userSpaceOnUse" x="-700" y="-400" width="2000" height="1400"><rect x="-700" y="-400" width="2000" height="1400" fill="#000"/><rect x="-60" y="-60" width="700" height="650" fill="url(#spr-af)"/></mask><linearGradient id="spr-ls" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F2F4F6"/><stop offset="1" stop-color="#A9AEB6"/></linearGradient><linearGradient id="spr-lv" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset="1" stop-color="#36AE57"/></linearGradient></defs><symbol id="sym-logo" viewBox="-43.5 600 815.5 274"><g transform="translate(-27.5 610) scale(0.5) translate(-200 -110)"><g transform="translate(200 110)"><g mask="url(#spr-am)"><path d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="url(#spr-ab)" stroke-width="26" fill="none" stroke-linejoin="round"/><path d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="url(#spr-ab)" stroke-width="17" fill="none" stroke-linejoin="round"/><path d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="url(#spr-ab)" stroke-width="14" fill="none" stroke-linejoin="round"/><path d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="url(#spr-ab)" stroke-width="12" fill="none" stroke-linejoin="round"/><path d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="url(#spr-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path d="M0 145H262" stroke="url(#spr-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path d="M40 212H322" stroke="url(#spr-ab)" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".85"/><path d="M110 240H345" stroke="url(#spr-ab)" stroke-width="9" fill="none" stroke-linejoin="round" opacity=".85"/><path d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D4FADC" stroke-width="8.8" fill="none" opacity=".85"/><path d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D4FADC" stroke-width="5.8" fill="none" opacity=".85"/><path d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D4FADC" stroke-width="4.8" fill="none" opacity=".85"/></g><path d="M350 212L402 163" stroke="url(#spr-ab)" stroke-width="13"/><path d="M368 222L422 170" stroke="url(#spr-ab)" stroke-width="13"/><path d="M386 232L442 178" stroke="url(#spr-ab)" stroke-width="13"/><path d="M404 242L462 188" stroke="url(#spr-ab)" stroke-width="12"/><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="url(#spr-ab)"/><path d="M372 145L460 144L505 180" stroke="#D4FADC" stroke-width="3.5" fill="none" opacity=".85"/></g></g><path fill-rule="evenodd" fill="url(#spr-ls)" d="M249 793L318.5 687Q322.4 680.5 329 680.5L338.5 680.5Q344.5 680.5 348 687L412 793L385 793L331 711L278 793ZM467.5 680.5L582 680.5L571.5 708L468 708A23 23 0 0 0 445 731L445 745A23 23 0 0 0 468 768L554 768L554 751.5L483 751.5L496 727.2L581.8 727.2L579.5 793L467.5 793A50 50 0 0 1 417.5 743L417.5 730.5A50 50 0 0 1 467.5 680.5Z"/><path fill="#5CDB76" d="M312.5 791L332 757.5L351.5 791Z"/><path fill="url(#spr-lv)" d="M594 680.5L623 680.5L668 762L721.5 680.5L751.5 680.5L692 785Q687 793 677 793L662 793Q654 793 650 786Z"/></symbol><symbol id="sym-logo-vertical" viewBox="180 98 592 717"><g transform="translate(170 110)"><g mask="url(#spr-am)"><path d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="url(#spr-ab)" stroke-width="26" fill="none" stroke-linejoin="round"/><path d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="url(#spr-ab)" stroke-width="17" fill="none" stroke-linejoin="round"/><path d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="url(#spr-ab)" stroke-width="14" fill="none" stroke-linejoin="round"/><path d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="url(#spr-ab)" stroke-width="12" fill="none" stroke-linejoin="round"/><path d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="url(#spr-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path d="M0 145H262" stroke="url(#spr-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path d="M40 212H322" stroke="url(#spr-ab)" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".85"/><path d="M110 240H345" stroke="url(#spr-ab)" stroke-width="9" fill="none" stroke-linejoin="round" opacity=".85"/><path d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D4FADC" stroke-width="8.8" fill="none" opacity=".85"/><path d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D4FADC" stroke-width="5.8" fill="none" opacity=".85"/><path d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D4FADC" stroke-width="4.8" fill="none" opacity=".85"/></g><path d="M350 212L402 163" stroke="url(#spr-ab)" stroke-width="13"/><path d="M368 222L422 170" stroke="url(#spr-ab)" stroke-width="13"/><path d="M386 232L442 178" stroke="url(#spr-ab)" stroke-width="13"/><path d="M404 242L462 188" stroke="url(#spr-ab)" stroke-width="12"/><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="url(#spr-ab)"/><path d="M372 145L460 144L505 180" stroke="#D4FADC" stroke-width="3.5" fill="none" opacity=".85"/></g><path fill-rule="evenodd" fill="url(#spr-ls)" d="M249 793L318.5 687Q322.4 680.5 329 680.5L338.5 680.5Q344.5 680.5 348 687L412 793L385 793L331 711L278 793ZM467.5 680.5L582 680.5L571.5 708L468 708A23 23 0 0 0 445 731L445 745A23 23 0 0 0 468 768L554 768L554 751.5L483 751.5L496 727.2L581.8 727.2L579.5 793L467.5 793A50 50 0 0 1 417.5 743L417.5 730.5A50 50 0 0 1 467.5 680.5Z"/><path fill="#5CDB76" d="M312.5 791L332 757.5L351.5 791Z"/><path fill="url(#spr-lv)" d="M594 680.5L623 680.5L668 762L721.5 680.5L751.5 680.5L692 785Q687 793 677 793L662 793Q654 793 650 786Z"/></symbol><symbol id="sym-ave" viewBox="254 122 556 520"><g transform="translate(200 110)"><g mask="url(#spr-am)"><path d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="url(#spr-ab)" stroke-width="26" fill="none" stroke-linejoin="round"/><path d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="url(#spr-ab)" stroke-width="17" fill="none" stroke-linejoin="round"/><path d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="url(#spr-ab)" stroke-width="14" fill="none" stroke-linejoin="round"/><path d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="url(#spr-ab)" stroke-width="12" fill="none" stroke-linejoin="round"/><path d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="url(#spr-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path d="M0 145H262" stroke="url(#spr-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path d="M40 212H322" stroke="url(#spr-ab)" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".85"/><path d="M110 240H345" stroke="url(#spr-ab)" stroke-width="9" fill="none" stroke-linejoin="round" opacity=".85"/><path d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D4FADC" stroke-width="8.8" fill="none" opacity=".85"/><path d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D4FADC" stroke-width="5.8" fill="none" opacity=".85"/><path d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D4FADC" stroke-width="4.8" fill="none" opacity=".85"/></g><path d="M350 212L402 163" stroke="url(#spr-ab)" stroke-width="13"/><path d="M368 222L422 170" stroke="url(#spr-ab)" stroke-width="13"/><path d="M386 232L442 178" stroke="url(#spr-ab)" stroke-width="13"/><path d="M404 242L462 188" stroke="url(#spr-ab)" stroke-width="12"/><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="url(#spr-ab)"/><path d="M372 145L460 144L505 180" stroke="#D4FADC" stroke-width="3.5" fill="none" opacity=".85"/></g></symbol><symbol id="sym-logo-blanco" viewBox="-43.5 600 815.5 274"><g transform="translate(-27.5 610) scale(0.5) translate(-200 -110)"><g transform="translate(200 110)"><path d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#E9ECEF" stroke-width="26" fill="none" stroke-linejoin="round"/><path d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#E9ECEF" stroke-width="17" fill="none" stroke-linejoin="round"/><path d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#E9ECEF" stroke-width="14" fill="none" stroke-linejoin="round"/><path d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="#E9ECEF" stroke-width="12" fill="none" stroke-linejoin="round"/><path d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="#E9ECEF" stroke-width="11" fill="none" stroke-linejoin="round"/><path d="M0 145H262" stroke="#E9ECEF" stroke-width="11" fill="none" stroke-linejoin="round"/><path d="M40 212H322" stroke="#E9ECEF" stroke-width="10" fill="none" stroke-linejoin="round"/><path d="M110 240H345" stroke="#E9ECEF" stroke-width="9" fill="none" stroke-linejoin="round"/><path d="M350 212L402 163" stroke="#E9ECEF" stroke-width="13"/><path d="M368 222L422 170" stroke="#E9ECEF" stroke-width="13"/><path d="M386 232L442 178" stroke="#E9ECEF" stroke-width="13"/><path d="M404 242L462 188" stroke="#E9ECEF" stroke-width="12"/><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="#E9ECEF"/></g></g><path fill-rule="evenodd" fill="#E9ECEF" d="M249 793L318.5 687Q322.4 680.5 329 680.5L338.5 680.5Q344.5 680.5 348 687L412 793L385 793L331 711L278 793ZM467.5 680.5L582 680.5L571.5 708L468 708A23 23 0 0 0 445 731L445 745A23 23 0 0 0 468 768L554 768L554 751.5L483 751.5L496 727.2L581.8 727.2L579.5 793L467.5 793A50 50 0 0 1 417.5 743L417.5 730.5A50 50 0 0 1 467.5 680.5ZM312.5 791L332 757.5L351.5 791ZM594 680.5L623 680.5L668 762L721.5 680.5L751.5 680.5L692 785Q687 793 677 793L662 793Q654 793 650 786Z"/></symbol>
+  </svg>
+
+  <!-- Pantalla de arranque (una vez por sesión) -->
+  <div class="arranque" id="arranque" aria-hidden="true">
+    <div class="arranque__caja">
+      <svg class="vuelo arranque__logo vuelo--brillo" data-motor="arranque" data-vuelo="vertical" viewBox="180 98 592 717" aria-hidden="true"><defs><linearGradient id="va-ab" x1="0" y1="130" x2="0" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset=".55" stop-color="#4FD06B"/><stop offset="1" stop-color="#34AE55"/></linearGradient><radialGradient id="va-af" cx="440" cy="260" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".95" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="va-am" maskUnits="userSpaceOnUse" x="-700" y="-400" width="2000" height="1400"><rect x="-700" y="-400" width="2000" height="1400" fill="#000"/><rect x="-60" y="-60" width="700" height="650" fill="url(#va-af)"/></mask><linearGradient id="va-ls" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F2F4F6"/><stop offset="1" stop-color="#A9AEB6"/></linearGradient><linearGradient id="va-lv" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset="1" stop-color="#36AE57"/></linearGradient></defs><g transform="translate(170 110)"><g mask="url(#va-am)"><g class="vz" data-k="linea" data-o="0.00" data-x="0.62"><path class="vz-tr" pathLength="1" d="M0 145H262" stroke="url(#va-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M0 145H262" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-0.25s"/></g><g class="vz" data-k="linea" data-o="0.05" data-x="0.68"><path class="vz-tr" pathLength="1" d="M40 212H322" stroke="url(#va-ab)" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M40 212H322" stroke="#D9FBE0" stroke-width="4.0" fill="none" stroke-linecap="round" style="animation-delay:-0.62s"/></g><g class="vz" data-k="linea" data-o="0.10" data-x="0.74"><path class="vz-tr" pathLength="1" d="M110 240H345" stroke="url(#va-ab)" stroke-width="9" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M110 240H345" stroke="#D9FBE0" stroke-width="3.6" fill="none" stroke-linecap="round" style="animation-delay:-0.99s"/></g><g class="vz" data-k="linea" data-o="0.15" data-x="0.80"><path class="vz-tr" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="url(#va-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-1.48s"/></g><g class="vz" data-k="ala" data-o="0.20" data-x="0.30"><path class="vz-tr" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="url(#va-ab)" stroke-width="26" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D4FADC" stroke-width="8.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D9FBE0" stroke-width="10.4" fill="none" stroke-linecap="round" style="animation-delay:-0.00s"/></g><g class="vz" data-k="ala" data-o="0.25" data-x="0.37"><path class="vz-tr" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="url(#va-ab)" stroke-width="17" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D4FADC" stroke-width="5.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D9FBE0" stroke-width="6.8" fill="none" stroke-linecap="round" style="animation-delay:-0.37s"/></g><g class="vz" data-k="ala" data-o="0.30" data-x="0.44"><path class="vz-tr" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="url(#va-ab)" stroke-width="14" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D4FADC" stroke-width="4.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D9FBE0" stroke-width="5.6" fill="none" stroke-linecap="round" style="animation-delay:-0.74s"/></g><g class="vz" data-k="ala" data-o="0.35" data-x="0.51"><path class="vz-tr" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="url(#va-ab)" stroke-width="12" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="#D9FBE0" stroke-width="4.8" fill="none" stroke-linecap="round" style="animation-delay:-1.11s"/></g></g><g class="vz" data-k="cuello" data-o="0.44" data-x="0.12"><path class="vz-tr" pathLength="1" d="M350 212L402 163" stroke="url(#va-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.48" data-x="0.16"><path class="vz-tr" pathLength="1" d="M368 222L422 170" stroke="url(#va-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.52" data-x="0.20"><path class="vz-tr" pathLength="1" d="M386 232L442 178" stroke="url(#va-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.56" data-x="0.24"><path class="vz-tr" pathLength="1" d="M404 242L462 188" stroke="url(#va-ab)" stroke-width="12"/></g><g class="vz" data-k="cabeza" data-o="0.60" data-x="0.00"><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="url(#va-ab)"/><path d="M372 145L460 144L505 180" stroke="#D4FADC" stroke-width="3.5" fill="none" opacity=".85"/></g></g><g class="vz" data-k="letra" data-o="0.66" data-x="0.70"><path fill-rule="evenodd" fill="url(#va-ls)" d="M249 793L318.5 687Q322.4 680.5 329 680.5L338.5 680.5Q344.5 680.5 348 687L412 793L385 793L331 711L278 793Z"/></g><g class="vz" data-k="letra" data-o="0.72" data-x="0.76"><path fill="url(#va-ls)" d="M467.5 680.5L582 680.5L571.5 708L468 708A23 23 0 0 0 445 731L445 745A23 23 0 0 0 468 768L554 768L554 751.5L483 751.5L496 727.2L581.8 727.2L579.5 793L467.5 793A50 50 0 0 1 417.5 743L417.5 730.5A50 50 0 0 1 467.5 680.5Z"/></g><g class="vz" data-k="letra" data-o="0.78" data-x="0.82"><path fill="url(#va-lv)" d="M594 680.5L623 680.5L668 762L721.5 680.5L751.5 680.5L692 785Q687 793 677 793L662 793Q654 793 650 786Z"/></g><g class="vz" data-k="tri" data-o="0.90" data-x="0.58"><path fill="#5CDB76" d="M312.5 791L332 757.5L351.5 791Z"/></g></svg>
+      <p class="arranque__linea" id="arranque-linea">&gt; init AGV.SYS</p>
+      <div class="arranque__barra"><span id="arranque-barra"></span></div>
+      <p class="arranque__saltar">pulsa cualquier tecla para saltar</p>
+    </div>
+  </div>
+
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- ===================================================================
+       NAVEGACIÓN
+       =================================================================== -->
+  <header class="nav" id="nav">
+    <div class="contenedor nav__fila">
+      <a class="nav__marca" href="#inicio" aria-label="AGV, volver al inicio">
+        <svg class="vuelo nav__logo" data-vuelo="horizontal" viewBox="-43.5 600 815.5 274" aria-hidden="true"><defs><linearGradient id="vn-ab" x1="0" y1="130" x2="0" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset=".55" stop-color="#4FD06B"/><stop offset="1" stop-color="#34AE55"/></linearGradient><radialGradient id="vn-af" cx="440" cy="260" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".95" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="vn-am" maskUnits="userSpaceOnUse" x="-700" y="-400" width="2000" height="1400"><rect x="-700" y="-400" width="2000" height="1400" fill="#000"/><rect x="-60" y="-60" width="700" height="650" fill="url(#vn-af)"/></mask><linearGradient id="vn-ls" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F2F4F6"/><stop offset="1" stop-color="#A9AEB6"/></linearGradient><linearGradient id="vn-lv" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset="1" stop-color="#36AE57"/></linearGradient></defs><g transform="translate(-27.5 610) scale(0.5) translate(-200 -110)"><g transform="translate(200 110)"><g mask="url(#vn-am)"><g class="vz" data-k="linea" data-o="0.00" data-x="0.62"><path class="vz-tr" pathLength="1" d="M0 145H262" stroke="url(#vn-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M0 145H262" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-0.25s"/></g><g class="vz" data-k="linea" data-o="0.05" data-x="0.68"><path class="vz-tr" pathLength="1" d="M40 212H322" stroke="url(#vn-ab)" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M40 212H322" stroke="#D9FBE0" stroke-width="4.0" fill="none" stroke-linecap="round" style="animation-delay:-0.62s"/></g><g class="vz" data-k="linea" data-o="0.10" data-x="0.74"><path class="vz-tr" pathLength="1" d="M110 240H345" stroke="url(#vn-ab)" stroke-width="9" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M110 240H345" stroke="#D9FBE0" stroke-width="3.6" fill="none" stroke-linecap="round" style="animation-delay:-0.99s"/></g><g class="vz" data-k="linea" data-o="0.15" data-x="0.80"><path class="vz-tr" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="url(#vn-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-1.48s"/></g><g class="vz" data-k="ala" data-o="0.20" data-x="0.30"><path class="vz-tr" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="url(#vn-ab)" stroke-width="26" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D4FADC" stroke-width="8.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D9FBE0" stroke-width="10.4" fill="none" stroke-linecap="round" style="animation-delay:-0.00s"/></g><g class="vz" data-k="ala" data-o="0.25" data-x="0.37"><path class="vz-tr" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="url(#vn-ab)" stroke-width="17" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D4FADC" stroke-width="5.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D9FBE0" stroke-width="6.8" fill="none" stroke-linecap="round" style="animation-delay:-0.37s"/></g><g class="vz" data-k="ala" data-o="0.30" data-x="0.44"><path class="vz-tr" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="url(#vn-ab)" stroke-width="14" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D4FADC" stroke-width="4.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D9FBE0" stroke-width="5.6" fill="none" stroke-linecap="round" style="animation-delay:-0.74s"/></g><g class="vz" data-k="ala" data-o="0.35" data-x="0.51"><path class="vz-tr" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="url(#vn-ab)" stroke-width="12" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="#D9FBE0" stroke-width="4.8" fill="none" stroke-linecap="round" style="animation-delay:-1.11s"/></g></g><g class="vz" data-k="cuello" data-o="0.44" data-x="0.12"><path class="vz-tr" pathLength="1" d="M350 212L402 163" stroke="url(#vn-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.48" data-x="0.16"><path class="vz-tr" pathLength="1" d="M368 222L422 170" stroke="url(#vn-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.52" data-x="0.20"><path class="vz-tr" pathLength="1" d="M386 232L442 178" stroke="url(#vn-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.56" data-x="0.24"><path class="vz-tr" pathLength="1" d="M404 242L462 188" stroke="url(#vn-ab)" stroke-width="12"/></g><g class="vz" data-k="cabeza" data-o="0.60" data-x="0.00"><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="url(#vn-ab)"/><path d="M372 145L460 144L505 180" stroke="#D4FADC" stroke-width="3.5" fill="none" opacity=".85"/></g></g></g><path fill-rule="evenodd" fill="url(#vn-ls)" d="M249 793L318.5 687Q322.4 680.5 329 680.5L338.5 680.5Q344.5 680.5 348 687L412 793L385 793L331 711L278 793ZM467.5 680.5L582 680.5L571.5 708L468 708A23 23 0 0 0 445 731L445 745A23 23 0 0 0 468 768L554 768L554 751.5L483 751.5L496 727.2L581.8 727.2L579.5 793L467.5 793A50 50 0 0 1 417.5 743L417.5 730.5A50 50 0 0 1 467.5 680.5Z"/><path fill="#5CDB76" d="M312.5 791L332 757.5L351.5 791Z"/><path fill="url(#vn-lv)" d="M594 680.5L623 680.5L668 762L721.5 680.5L751.5 680.5L692 785Q687 793 677 793L662 793Q654 793 650 786Z"/></svg>
+      </a>
+      <nav aria-label="Principal">
+        <ul class="nav__links">
+          <li><a href="#video">video</a></li>
+          <li><a href="#perfil">perfil</a></li>
+          <li><a href="#presentacion">habilidades</a></li>
+          <li><a href="#proyectos">proyectos</a></li>
+          <li><a href="#laboratorio">lab</a></li>
+          <li><a href="#contacto">contacto</a></li>
+        </ul>
+      </nav>
+      <p class="nav__estado"><span class="punto-vivo" aria-hidden="true"></span> online · VLP</p>
+    </div>
+    <div class="nav__progreso" id="nav-progreso" aria-hidden="true"></div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- =================================================================
+         HERO
+         ================================================================= -->
+    <section id="inicio" class="hero" aria-labelledby="hero-titulo">
+      <div class="hero__fondo" aria-hidden="true">
+        <canvas class="hero__piso" id="piso"></canvas>
+        <div class="hero__rayas"><i></i><i></i><i></i><i></i><i></i></div>
+        <canvas class="hero__lluvia" id="lluvia"></canvas>
+      </div>
+      <canvas class="hero__haces" id="haces" aria-hidden="true"></canvas>
+
+      <div class="contenedor hero__grilla">
+        <div class="hero__texto">
+          <p class="hud-etiqueta"><span>FULL STACK DEVELOPER</span><b>|</b><span>ANALISTA PROGRAMADOR</span><b>|</b><span>ARQUITECTURA CLOUD</span></p>
+
+          <h1 id="hero-titulo" class="hero__nombre">
+            <span class="glitch" data-text="ALEJANDRO">ALEJANDRO</span>
+            <span class="glitch glitch--acero" data-text="GONZÁLEZ VELIZ">GONZÁLEZ VELIZ</span>
+          </h1>
+
+          <p class="hero__rol" aria-live="polite">
+            <span class="hero__prompt" aria-hidden="true">&gt;_</span>
+            <span id="rol-texto">Full Stack Developer</span><span class="cursor" aria-hidden="true">▌</span>
+          </p>
+
+          <p class="hero__bajada">
+            Analista Programador titulado y estudiante de último año de Ingeniería en Informática en INACAP.
+            Diseño y desarrollo aplicaciones web escalables, APIs y automatizaciones con Python, PostgreSQL,
+            Docker y Linux, desde el modelado de datos hasta el despliegue en la nube.
+          </p>
+
+          <div class="hero__acciones">
+            <a class="boton boton--primario" href="mailto:alejandro.aquest@gmail.com"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2"/><path d="m3.5 7 8.5 6.5L20.5 7"/></svg> Contactar</a>
+            <a class="boton" href="#video"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5Z" fill="currentColor" stroke="none"/></svg> Ver presentación</a>
+            <a class="boton boton--icono" href="https://www.linkedin.com/in/alejandro-gonzalez-veliz-2647b3326/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg></a>
+            <a class="boton boton--icono" href="https://github.com/AGAquest" target="_blank" rel="noopener" aria-label="GitHub"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg></a>
+          </div>
+
+          <dl class="hero__datos">
+            <div class="dato-rota"><dt id="dato-rota-t">liderazgo</dt><dd id="dato-rota-v">3 años</dd></div>
+            <div><dt>especializaciones</dt><dd data-contar="6">6</dd></div>
+            <div><dt>proyectos</dt><dd data-contar="4">4</dd></div>
+          </dl>
+        </div>
+
+        <!-- Emblema AGV -->
+        <div class="emblema" aria-hidden="true">
+          <svg class="emblema__aros" viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="96" class="aro aro--1"/>
+            <circle cx="100" cy="100" r="86" class="aro aro--2"/>
+            <circle cx="100" cy="100" r="74" class="aro aro--3"/>
+            <circle cx="100" cy="100" r="60" class="aro aro--4"/>
+          </svg>
+          <svg class="vuelo vuelo--brillo vuelo--luz emblema__logo" data-vuelo="vertical" viewBox="180 98 592 717" aria-hidden="true"><defs><linearGradient id="vh-ab" x1="0" y1="130" x2="0" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset=".55" stop-color="#4FD06B"/><stop offset="1" stop-color="#34AE55"/></linearGradient><radialGradient id="vh-af" cx="440" cy="260" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".95" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="vh-am" maskUnits="userSpaceOnUse" x="-700" y="-400" width="2000" height="1400"><rect x="-700" y="-400" width="2000" height="1400" fill="#000"/><rect x="-60" y="-60" width="700" height="650" fill="url(#vh-af)"/></mask><linearGradient id="vh-ls" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F2F4F6"/><stop offset="1" stop-color="#A9AEB6"/></linearGradient><linearGradient id="vh-lv" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset="1" stop-color="#36AE57"/></linearGradient></defs><g transform="translate(170 110)"><g mask="url(#vh-am)"><g class="vz" data-k="linea" data-o="0.00" data-x="0.62"><path class="vz-tr" pathLength="1" d="M0 145H262" stroke="url(#vh-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M0 145H262" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-0.25s"/></g><g class="vz" data-k="linea" data-o="0.05" data-x="0.68"><path class="vz-tr" pathLength="1" d="M40 212H322" stroke="url(#vh-ab)" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M40 212H322" stroke="#D9FBE0" stroke-width="4.0" fill="none" stroke-linecap="round" style="animation-delay:-0.62s"/></g><g class="vz" data-k="linea" data-o="0.10" data-x="0.74"><path class="vz-tr" pathLength="1" d="M110 240H345" stroke="url(#vh-ab)" stroke-width="9" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M110 240H345" stroke="#D9FBE0" stroke-width="3.6" fill="none" stroke-linecap="round" style="animation-delay:-0.99s"/></g><g class="vz" data-k="linea" data-o="0.15" data-x="0.80"><path class="vz-tr" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="url(#vh-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-1.48s"/></g><g class="vz" data-k="ala" data-o="0.20" data-x="0.30"><path class="vz-tr" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="url(#vh-ab)" stroke-width="26" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D4FADC" stroke-width="8.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D9FBE0" stroke-width="10.4" fill="none" stroke-linecap="round" style="animation-delay:-0.00s"/></g><g class="vz" data-k="ala" data-o="0.25" data-x="0.37"><path class="vz-tr" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="url(#vh-ab)" stroke-width="17" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D4FADC" stroke-width="5.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D9FBE0" stroke-width="6.8" fill="none" stroke-linecap="round" style="animation-delay:-0.37s"/></g><g class="vz" data-k="ala" data-o="0.30" data-x="0.44"><path class="vz-tr" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="url(#vh-ab)" stroke-width="14" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D4FADC" stroke-width="4.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D9FBE0" stroke-width="5.6" fill="none" stroke-linecap="round" style="animation-delay:-0.74s"/></g><g class="vz" data-k="ala" data-o="0.35" data-x="0.51"><path class="vz-tr" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="url(#vh-ab)" stroke-width="12" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="#D9FBE0" stroke-width="4.8" fill="none" stroke-linecap="round" style="animation-delay:-1.11s"/></g></g><g class="vz" data-k="cuello" data-o="0.44" data-x="0.12"><path class="vz-tr" pathLength="1" d="M350 212L402 163" stroke="url(#vh-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.48" data-x="0.16"><path class="vz-tr" pathLength="1" d="M368 222L422 170" stroke="url(#vh-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.52" data-x="0.20"><path class="vz-tr" pathLength="1" d="M386 232L442 178" stroke="url(#vh-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.56" data-x="0.24"><path class="vz-tr" pathLength="1" d="M404 242L462 188" stroke="url(#vh-ab)" stroke-width="12"/></g><g class="vz" data-k="cabeza" data-o="0.60" data-x="0.00"><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="url(#vh-ab)"/><path d="M372 145L460 144L505 180" stroke="#D4FADC" stroke-width="3.5" fill="none" opacity=".85"/></g></g><g class="vz" data-k="letra" data-o="0.66" data-x="0.70"><path fill-rule="evenodd" fill="url(#vh-ls)" d="M249 793L318.5 687Q322.4 680.5 329 680.5L338.5 680.5Q344.5 680.5 348 687L412 793L385 793L331 711L278 793Z"/></g><g class="vz" data-k="letra" data-o="0.72" data-x="0.76"><path fill="url(#vh-ls)" d="M467.5 680.5L582 680.5L571.5 708L468 708A23 23 0 0 0 445 731L445 745A23 23 0 0 0 468 768L554 768L554 751.5L483 751.5L496 727.2L581.8 727.2L579.5 793L467.5 793A50 50 0 0 1 417.5 743L417.5 730.5A50 50 0 0 1 467.5 680.5Z"/></g><g class="vz" data-k="letra" data-o="0.78" data-x="0.82"><path fill="url(#vh-lv)" d="M594 680.5L623 680.5L668 762L721.5 680.5L751.5 680.5L692 785Q687 793 677 793L662 793Q654 793 650 786Z"/></g><g class="vz" data-k="tri" data-o="0.90" data-x="0.58"><path fill="#5CDB76" d="M312.5 791L332 757.5L351.5 791Z"/></g></svg>
+          <span class="emblema__barrido"></span>
+          <span class="hud-esquinas"></span>
+          <span class="emblema__dato emblema__dato--1">cloud // aws</span>
+          <span class="emblema__dato emblema__dato--2">api // django</span>
+          <span class="emblema__dato emblema__dato--3">app // flutter</span>
+          <span class="emblema__dato emblema__dato--4">web // react</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         PRESENTACIÓN (animación vectorial con línea de tiempo)
+         ================================================================= -->
+    <section id="video" class="seccion seccion--alterna" aria-labelledby="video-titulo">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <p class="seccion__num">01 // presentación</p>
+          <h2 id="video-titulo" class="titulo">Presentación</h2>
+          <p class="seccion__nota">Una presentación de 24 segundos. Usa los capítulos, arrastra la línea de tiempo o haz clic en los proyectos.</p>
+        </header>
+
+        <div class="video" id="reproductor" tabindex="0" aria-label="Reproductor de la presentación. Espacio para reproducir o pausar, flechas para avanzar o retroceder.">
+          <div class="video__escenario" id="escenario">
+            <canvas class="video__haces" id="v-haces" aria-hidden="true"></canvas>
+            <!-- 1 · Presentación -->
+            <div class="escena" data-escena="0">
+              <div class="v-intro">
+                <svg id="v-logo" class="vuelo v-logo" data-motor="video" data-vuelo="vertical" viewBox="180 98 592 717" aria-hidden="true"><defs><linearGradient id="vv-ab" x1="0" y1="130" x2="0" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset=".55" stop-color="#4FD06B"/><stop offset="1" stop-color="#34AE55"/></linearGradient><radialGradient id="vv-af" cx="440" cy="260" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".95" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="vv-am" maskUnits="userSpaceOnUse" x="-700" y="-400" width="2000" height="1400"><rect x="-700" y="-400" width="2000" height="1400" fill="#000"/><rect x="-60" y="-60" width="700" height="650" fill="url(#vv-af)"/></mask><linearGradient id="vv-ls" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F2F4F6"/><stop offset="1" stop-color="#A9AEB6"/></linearGradient><linearGradient id="vv-lv" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset="1" stop-color="#36AE57"/></linearGradient></defs><g transform="translate(170 110)"><g mask="url(#vv-am)"><g class="vz" data-k="linea" data-o="0.00" data-x="0.62"><path class="vz-tr" pathLength="1" d="M0 145H262" stroke="url(#vv-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M0 145H262" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-0.25s"/></g><g class="vz" data-k="linea" data-o="0.05" data-x="0.68"><path class="vz-tr" pathLength="1" d="M40 212H322" stroke="url(#vv-ab)" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M40 212H322" stroke="#D9FBE0" stroke-width="4.0" fill="none" stroke-linecap="round" style="animation-delay:-0.62s"/></g><g class="vz" data-k="linea" data-o="0.10" data-x="0.74"><path class="vz-tr" pathLength="1" d="M110 240H345" stroke="url(#vv-ab)" stroke-width="9" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M110 240H345" stroke="#D9FBE0" stroke-width="3.6" fill="none" stroke-linecap="round" style="animation-delay:-0.99s"/></g><g class="vz" data-k="linea" data-o="0.15" data-x="0.80"><path class="vz-tr" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="url(#vv-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-1.48s"/></g><g class="vz" data-k="ala" data-o="0.20" data-x="0.30"><path class="vz-tr" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="url(#vv-ab)" stroke-width="26" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D4FADC" stroke-width="8.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D9FBE0" stroke-width="10.4" fill="none" stroke-linecap="round" style="animation-delay:-0.00s"/></g><g class="vz" data-k="ala" data-o="0.25" data-x="0.37"><path class="vz-tr" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="url(#vv-ab)" stroke-width="17" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D4FADC" stroke-width="5.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D9FBE0" stroke-width="6.8" fill="none" stroke-linecap="round" style="animation-delay:-0.37s"/></g><g class="vz" data-k="ala" data-o="0.30" data-x="0.44"><path class="vz-tr" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="url(#vv-ab)" stroke-width="14" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D4FADC" stroke-width="4.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D9FBE0" stroke-width="5.6" fill="none" stroke-linecap="round" style="animation-delay:-0.74s"/></g><g class="vz" data-k="ala" data-o="0.35" data-x="0.51"><path class="vz-tr" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="url(#vv-ab)" stroke-width="12" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="#D9FBE0" stroke-width="4.8" fill="none" stroke-linecap="round" style="animation-delay:-1.11s"/></g></g><g class="vz" data-k="cuello" data-o="0.44" data-x="0.12"><path class="vz-tr" pathLength="1" d="M350 212L402 163" stroke="url(#vv-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.48" data-x="0.16"><path class="vz-tr" pathLength="1" d="M368 222L422 170" stroke="url(#vv-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.52" data-x="0.20"><path class="vz-tr" pathLength="1" d="M386 232L442 178" stroke="url(#vv-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.56" data-x="0.24"><path class="vz-tr" pathLength="1" d="M404 242L462 188" stroke="url(#vv-ab)" stroke-width="12"/></g><g class="vz" data-k="cabeza" data-o="0.60" data-x="0.00"><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="url(#vv-ab)"/><path d="M372 145L460 144L505 180" stroke="#D4FADC" stroke-width="3.5" fill="none" opacity=".85"/></g></g><g class="vz" data-k="letra" data-o="0.66" data-x="0.70"><path fill-rule="evenodd" fill="url(#vv-ls)" d="M249 793L318.5 687Q322.4 680.5 329 680.5L338.5 680.5Q344.5 680.5 348 687L412 793L385 793L331 711L278 793Z"/></g><g class="vz" data-k="letra" data-o="0.72" data-x="0.76"><path fill="url(#vv-ls)" d="M467.5 680.5L582 680.5L571.5 708L468 708A23 23 0 0 0 445 731L445 745A23 23 0 0 0 468 768L554 768L554 751.5L483 751.5L496 727.2L581.8 727.2L579.5 793L467.5 793A50 50 0 0 1 417.5 743L417.5 730.5A50 50 0 0 1 467.5 680.5Z"/></g><g class="vz" data-k="letra" data-o="0.78" data-x="0.82"><path fill="url(#vv-lv)" d="M594 680.5L623 680.5L668 762L721.5 680.5L751.5 680.5L692 785Q687 793 677 793L662 793Q654 793 650 786Z"/></g><g class="vz" data-k="tri" data-o="0.90" data-x="0.58"><path fill="#5CDB76" d="M312.5 791L332 757.5L351.5 791Z"/></g></svg>
+                <p class="v-intro__nombre" id="v-intro-nombre">Alejandro González Veliz</p>
+                <p class="v-intro__cargo" id="v-intro-cargo">Full Stack Developer <b>|</b> Analista Programador <b>|</b> Arquitectura Cloud</p>
+              </div>
+            </div>
+            <!-- 2 · Perfil -->
+            <div class="escena" data-escena="1">
+              <div class="v-emblema" id="v-emblema"><svg viewBox="0 0 200 200" class="v-emblema__aro"><circle cx="100" cy="100" r="94"/><circle cx="100" cy="100" r="80" stroke-dasharray="3 7"/></svg><svg class="vuelo v-emblema__logo" data-motor="video" data-vuelo="isotipo" viewBox="254 122 556 520" aria-hidden="true"><defs><linearGradient id="ve-ab" x1="0" y1="130" x2="0" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset=".55" stop-color="#4FD06B"/><stop offset="1" stop-color="#34AE55"/></linearGradient><radialGradient id="ve-af" cx="440" cy="260" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".95" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="ve-am" maskUnits="userSpaceOnUse" x="-700" y="-400" width="2000" height="1400"><rect x="-700" y="-400" width="2000" height="1400" fill="#000"/><rect x="-60" y="-60" width="700" height="650" fill="url(#ve-af)"/></mask><linearGradient id="ve-ls" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F2F4F6"/><stop offset="1" stop-color="#A9AEB6"/></linearGradient><linearGradient id="ve-lv" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset="1" stop-color="#36AE57"/></linearGradient></defs><g transform="translate(200 110)"><g mask="url(#ve-am)"><g class="vz" data-k="linea" data-o="0.00" data-x="0.62"><path class="vz-tr" pathLength="1" d="M0 145H262" stroke="url(#ve-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M0 145H262" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-0.25s"/></g><g class="vz" data-k="linea" data-o="0.05" data-x="0.68"><path class="vz-tr" pathLength="1" d="M40 212H322" stroke="url(#ve-ab)" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M40 212H322" stroke="#D9FBE0" stroke-width="4.0" fill="none" stroke-linecap="round" style="animation-delay:-0.62s"/></g><g class="vz" data-k="linea" data-o="0.10" data-x="0.74"><path class="vz-tr" pathLength="1" d="M110 240H345" stroke="url(#ve-ab)" stroke-width="9" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M110 240H345" stroke="#D9FBE0" stroke-width="3.6" fill="none" stroke-linecap="round" style="animation-delay:-0.99s"/></g><g class="vz" data-k="linea" data-o="0.15" data-x="0.80"><path class="vz-tr" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="url(#ve-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-1.48s"/></g><g class="vz" data-k="ala" data-o="0.20" data-x="0.30"><path class="vz-tr" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="url(#ve-ab)" stroke-width="26" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D4FADC" stroke-width="8.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D9FBE0" stroke-width="10.4" fill="none" stroke-linecap="round" style="animation-delay:-0.00s"/></g><g class="vz" data-k="ala" data-o="0.25" data-x="0.37"><path class="vz-tr" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="url(#ve-ab)" stroke-width="17" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D4FADC" stroke-width="5.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D9FBE0" stroke-width="6.8" fill="none" stroke-linecap="round" style="animation-delay:-0.37s"/></g><g class="vz" data-k="ala" data-o="0.30" data-x="0.44"><path class="vz-tr" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="url(#ve-ab)" stroke-width="14" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D4FADC" stroke-width="4.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D9FBE0" stroke-width="5.6" fill="none" stroke-linecap="round" style="animation-delay:-0.74s"/></g><g class="vz" data-k="ala" data-o="0.35" data-x="0.51"><path class="vz-tr" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="url(#ve-ab)" stroke-width="12" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="#D9FBE0" stroke-width="4.8" fill="none" stroke-linecap="round" style="animation-delay:-1.11s"/></g></g><g class="vz" data-k="cuello" data-o="0.44" data-x="0.12"><path class="vz-tr" pathLength="1" d="M350 212L402 163" stroke="url(#ve-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.48" data-x="0.16"><path class="vz-tr" pathLength="1" d="M368 222L422 170" stroke="url(#ve-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.52" data-x="0.20"><path class="vz-tr" pathLength="1" d="M386 232L442 178" stroke="url(#ve-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.56" data-x="0.24"><path class="vz-tr" pathLength="1" d="M404 242L462 188" stroke="url(#ve-ab)" stroke-width="12"/></g><g class="vz" data-k="cabeza" data-o="0.60" data-x="0.00"><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="url(#ve-ab)"/><path d="M372 145L460 144L505 180" stroke="#D4FADC" stroke-width="3.5" fill="none" opacity=".85"/></g></g></svg><span class="v-emblema__scan"></span></div>
+              <div class="v-identidad">
+                <p class="v-kicker" id="v-kicker">perfil profesional</p>
+                <p class="v-frase"><span>Analista Programador titulado.</span><span>Full stack, cloud y automatización.</span><span>Último año de Ingeniería en Informática.</span></p>
+                <p class="v-lugar" id="v-lugar">Región de Valparaíso, Chile</p>
+              </div>
+            </div>
+            <!-- 3 · Habilidades -->
+            <div class="escena" data-escena="2">
+              <div class="v-orbita" id="v-orbita">
+                <div class="v-orbita__centro"><svg class="vuelo v-orbita__ave" data-motor="video" data-vuelo="isotipo" viewBox="254 122 556 520" aria-hidden="true"><defs><linearGradient id="vo-ab" x1="0" y1="130" x2="0" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset=".55" stop-color="#4FD06B"/><stop offset="1" stop-color="#34AE55"/></linearGradient><radialGradient id="vo-af" cx="440" cy="260" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".95" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="vo-am" maskUnits="userSpaceOnUse" x="-700" y="-400" width="2000" height="1400"><rect x="-700" y="-400" width="2000" height="1400" fill="#000"/><rect x="-60" y="-60" width="700" height="650" fill="url(#vo-af)"/></mask><linearGradient id="vo-ls" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F2F4F6"/><stop offset="1" stop-color="#A9AEB6"/></linearGradient><linearGradient id="vo-lv" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset="1" stop-color="#36AE57"/></linearGradient></defs><g transform="translate(200 110)"><g mask="url(#vo-am)"><g class="vz" data-k="linea" data-o="0.00" data-x="0.62"><path class="vz-tr" pathLength="1" d="M0 145H262" stroke="url(#vo-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M0 145H262" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-0.25s"/></g><g class="vz" data-k="linea" data-o="0.05" data-x="0.68"><path class="vz-tr" pathLength="1" d="M40 212H322" stroke="url(#vo-ab)" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M40 212H322" stroke="#D9FBE0" stroke-width="4.0" fill="none" stroke-linecap="round" style="animation-delay:-0.62s"/></g><g class="vz" data-k="linea" data-o="0.10" data-x="0.74"><path class="vz-tr" pathLength="1" d="M110 240H345" stroke="url(#vo-ab)" stroke-width="9" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M110 240H345" stroke="#D9FBE0" stroke-width="3.6" fill="none" stroke-linecap="round" style="animation-delay:-0.99s"/></g><g class="vz" data-k="linea" data-o="0.15" data-x="0.80"><path class="vz-tr" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="url(#vo-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-1.48s"/></g><g class="vz" data-k="ala" data-o="0.20" data-x="0.30"><path class="vz-tr" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="url(#vo-ab)" stroke-width="26" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D4FADC" stroke-width="8.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D9FBE0" stroke-width="10.4" fill="none" stroke-linecap="round" style="animation-delay:-0.00s"/></g><g class="vz" data-k="ala" data-o="0.25" data-x="0.37"><path class="vz-tr" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="url(#vo-ab)" stroke-width="17" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D4FADC" stroke-width="5.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D9FBE0" stroke-width="6.8" fill="none" stroke-linecap="round" style="animation-delay:-0.37s"/></g><g class="vz" data-k="ala" data-o="0.30" data-x="0.44"><path class="vz-tr" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="url(#vo-ab)" stroke-width="14" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D4FADC" stroke-width="4.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D9FBE0" stroke-width="5.6" fill="none" stroke-linecap="round" style="animation-delay:-0.74s"/></g><g class="vz" data-k="ala" data-o="0.35" data-x="0.51"><path class="vz-tr" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="url(#vo-ab)" stroke-width="12" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="#D9FBE0" stroke-width="4.8" fill="none" stroke-linecap="round" style="animation-delay:-1.11s"/></g></g><g class="vz" data-k="cuello" data-o="0.44" data-x="0.12"><path class="vz-tr" pathLength="1" d="M350 212L402 163" stroke="url(#vo-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.48" data-x="0.16"><path class="vz-tr" pathLength="1" d="M368 222L422 170" stroke="url(#vo-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.52" data-x="0.20"><path class="vz-tr" pathLength="1" d="M386 232L442 178" stroke="url(#vo-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.56" data-x="0.24"><path class="vz-tr" pathLength="1" d="M404 242L462 188" stroke="url(#vo-ab)" stroke-width="12"/></g><g class="vz" data-k="cabeza" data-o="0.60" data-x="0.00"><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="url(#vo-ab)"/><path d="M372 145L460 144L505 180" stroke="#D4FADC" stroke-width="3.5" fill="none" opacity=".85"/></g></g></svg></div>
+              </div>
+              <p class="v-rotulo">habilidades técnicas</p>
+            </div>
+            <!-- 4 · Proyectos (interactivos) -->
+            <div class="escena" data-escena="3">
+              <p class="v-rotulo v-rotulo--arriba">proyectos destacados</p>
+              <div class="v-proyectos" id="v-proyectos"></div>
+            </div>
+            <!-- 5 · Trayectoria -->
+            <div class="escena" data-escena="4">
+              <p class="v-rotulo v-rotulo--arriba">trayectoria</p>
+              <div class="v-linea" id="v-linea"><span class="v-linea__barra" id="v-linea-barra"></span></div>
+            </div>
+            <!-- 6 · Contacto -->
+            <div class="escena" data-escena="5">
+              <div class="v-final">
+                <svg class="vuelo v-final__logo" data-motor="video" data-vuelo="horizontal" viewBox="-43.5 600 815.5 274" aria-hidden="true"><defs><linearGradient id="vf-ab" x1="0" y1="130" x2="0" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset=".55" stop-color="#4FD06B"/><stop offset="1" stop-color="#34AE55"/></linearGradient><radialGradient id="vf-af" cx="440" cy="260" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".95" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="vf-am" maskUnits="userSpaceOnUse" x="-700" y="-400" width="2000" height="1400"><rect x="-700" y="-400" width="2000" height="1400" fill="#000"/><rect x="-60" y="-60" width="700" height="650" fill="url(#vf-af)"/></mask><linearGradient id="vf-ls" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F2F4F6"/><stop offset="1" stop-color="#A9AEB6"/></linearGradient><linearGradient id="vf-lv" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset="1" stop-color="#36AE57"/></linearGradient></defs><g transform="translate(-27.5 610) scale(0.5) translate(-200 -110)"><g transform="translate(200 110)"><g mask="url(#vf-am)"><g class="vz" data-k="linea" data-o="0.00" data-x="0.62"><path class="vz-tr" pathLength="1" d="M0 145H262" stroke="url(#vf-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M0 145H262" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-0.25s"/></g><g class="vz" data-k="linea" data-o="0.05" data-x="0.68"><path class="vz-tr" pathLength="1" d="M40 212H322" stroke="url(#vf-ab)" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M40 212H322" stroke="#D9FBE0" stroke-width="4.0" fill="none" stroke-linecap="round" style="animation-delay:-0.62s"/></g><g class="vz" data-k="linea" data-o="0.10" data-x="0.74"><path class="vz-tr" pathLength="1" d="M110 240H345" stroke="url(#vf-ab)" stroke-width="9" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M110 240H345" stroke="#D9FBE0" stroke-width="3.6" fill="none" stroke-linecap="round" style="animation-delay:-0.99s"/></g><g class="vz" data-k="linea" data-o="0.15" data-x="0.80"><path class="vz-tr" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="url(#vf-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-1.48s"/></g><g class="vz" data-k="ala" data-o="0.20" data-x="0.30"><path class="vz-tr" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="url(#vf-ab)" stroke-width="26" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D4FADC" stroke-width="8.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D9FBE0" stroke-width="10.4" fill="none" stroke-linecap="round" style="animation-delay:-0.00s"/></g><g class="vz" data-k="ala" data-o="0.25" data-x="0.37"><path class="vz-tr" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="url(#vf-ab)" stroke-width="17" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D4FADC" stroke-width="5.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D9FBE0" stroke-width="6.8" fill="none" stroke-linecap="round" style="animation-delay:-0.37s"/></g><g class="vz" data-k="ala" data-o="0.30" data-x="0.44"><path class="vz-tr" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="url(#vf-ab)" stroke-width="14" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D4FADC" stroke-width="4.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D9FBE0" stroke-width="5.6" fill="none" stroke-linecap="round" style="animation-delay:-0.74s"/></g><g class="vz" data-k="ala" data-o="0.35" data-x="0.51"><path class="vz-tr" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="url(#vf-ab)" stroke-width="12" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="#D9FBE0" stroke-width="4.8" fill="none" stroke-linecap="round" style="animation-delay:-1.11s"/></g></g><g class="vz" data-k="cuello" data-o="0.44" data-x="0.12"><path class="vz-tr" pathLength="1" d="M350 212L402 163" stroke="url(#vf-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.48" data-x="0.16"><path class="vz-tr" pathLength="1" d="M368 222L422 170" stroke="url(#vf-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.52" data-x="0.20"><path class="vz-tr" pathLength="1" d="M386 232L442 178" stroke="url(#vf-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.56" data-x="0.24"><path class="vz-tr" pathLength="1" d="M404 242L462 188" stroke="url(#vf-ab)" stroke-width="12"/></g><g class="vz" data-k="cabeza" data-o="0.60" data-x="0.00"><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="url(#vf-ab)"/><path d="M372 145L460 144L505 180" stroke="#D4FADC" stroke-width="3.5" fill="none" opacity=".85"/></g></g></g><g class="vz" data-k="letra" data-o="0.66" data-x="0.70"><path fill-rule="evenodd" fill="url(#vf-ls)" d="M249 793L318.5 687Q322.4 680.5 329 680.5L338.5 680.5Q344.5 680.5 348 687L412 793L385 793L331 711L278 793Z"/></g><g class="vz" data-k="letra" data-o="0.72" data-x="0.76"><path fill="url(#vf-ls)" d="M467.5 680.5L582 680.5L571.5 708L468 708A23 23 0 0 0 445 731L445 745A23 23 0 0 0 468 768L554 768L554 751.5L483 751.5L496 727.2L581.8 727.2L579.5 793L467.5 793A50 50 0 0 1 417.5 743L417.5 730.5A50 50 0 0 1 467.5 680.5Z"/></g><g class="vz" data-k="letra" data-o="0.78" data-x="0.82"><path fill="url(#vf-lv)" d="M594 680.5L623 680.5L668 762L721.5 680.5L751.5 680.5L692 785Q687 793 677 793L662 793Q654 793 650 786Z"/></g><g class="vz" data-k="tri" data-o="0.90" data-x="0.58"><path fill="#5CDB76" d="M312.5 791L332 757.5L351.5 791Z"/></g></svg>
+                <p class="v-final__titulo" id="v-final-titulo">Conversemos</p>
+                <a class="v-final__correo" href="mailto:alejandro.aquest@gmail.com" tabindex="-1">alejandro.aquest@gmail.com</a>
+              </div>
+            </div>
+            <div class="video__scanlines" aria-hidden="true"></div>
+            <button class="video__portada" type="button" id="video-portada" aria-label="Reproducir presentación">
+              <span class="video__play"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5Z" fill="currentColor" stroke="none"/></svg></span>
+              <span class="video__portada-texto">Reproducir presentación · 0:24</span>
+            </button>
+          </div>
+
+          <div class="video__controles">
+            <button class="control" type="button" id="video-play" aria-label="Reproducir"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4.5v15l12-7.5Z" fill="currentColor" stroke="none"/></svg></button>
+            <span class="video__tiempo" id="video-tiempo">0:00 / 0:24</span>
+            <div class="video__linea">
+              <input type="range" id="video-rango" min="0" max="48000" step="10" value="0" aria-label="Línea de tiempo">
+              <div class="video__marcas" id="video-marcas" aria-hidden="true"></div>
+            </div>
+            <button class="control" type="button" id="video-pantalla" aria-label="Pantalla completa"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+          </div>
+          <div class="video__capitulos" id="video-capitulos" role="group" aria-label="Capítulos"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cinta de tecnologías -->
+    <div class="cinta" aria-label="Tecnologías con las que trabajo">
+      <ul class="cinta__pista">
+        <li>Python</li><li>Django</li><li>FastAPI</li><li>PHP</li><li>React</li><li>Flutter</li><li>Dart</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>PostgreSQL</li><li>SQL</li><li>ETL</li><li>AWS</li><li>EC2</li><li>RDS</li><li>CloudFormation</li><li>Docker</li><li>Linux</li><li>Git</li><li>Scrum</li><li>Kanban</li><li>IA generativa</li><li>pytest</li>
+      </ul>
+    </div>
+
+    <!-- =================================================================
+         PERFIL
+         ================================================================= -->
+    <section id="perfil" class="seccion" aria-labelledby="perfil-titulo">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <p class="seccion__num">02 // perfil</p>
+          <h2 id="perfil-titulo" class="titulo">Quién soy</h2>
+        </header>
+
+        <div class="perfil">
+          <div class="perfil__texto">
+            <p class="perfil__lead">
+              Soy <strong>Analista Programador titulado</strong> y estudiante de <strong>último año de Ingeniería en
+              Informática en INACAP Valparaíso</strong>. Me especializo en <span class="resalte">desarrollo full stack,
+              arquitectura cloud y gestión de bases de datos</span>, con foco en soluciones seguras y eficientes.
+            </p>
+            <p>
+              Desde 2022 trabajo como <strong>desarrollador full stack y consultor TI freelance</strong>: construyo
+              sistemas web a medida y automatizaciones con Python (Django y FastAPI) sobre PostgreSQL, Docker y Linux,
+              imparto tutorías técnicas y doy soporte a equipos. En el frontend uso React, desarrollo apps móviles con
+              Flutter y despliego en AWS, incorporando IA para automatizar procesos.
+            </p>
+            <p>
+              Hice mi práctica como <strong>ayudante de actividades prácticas en INACAP Sede Valparaíso</strong>,
+              apoyando clases y laboratorios de primer año. Como <strong>delegado estudiantil entre 2022 y 2025</strong>
+              desarrollé liderazgo y coordinación de equipos, y trabajo con metodologías ágiles (Scrum y Kanban).
+            </p>
+            <h3 class="perfil__sub">Habilidades blandas</h3>
+            <ul class="chapas chapas--blandas">
+              <li>Liderazgo</li><li>Comunicación efectiva</li><li>Trabajo en equipo</li><li>Pensamiento analítico</li>
+              <li>Resolución de problemas</li><li>Atención al detalle</li><li>Planificación y orden</li><li>Responsabilidad</li>
+              <li>Compromiso</li><li>Aprendizaje continuo</li>
+            </ul>
+          </div>
+
+          <aside class="panel-hud ficha" aria-label="Ficha técnica">
+            <span class="hud-esquinas" aria-hidden="true"></span>
+            <p class="ficha__titulo">sys.status // ficha</p>
+            <dl class="ficha__datos">
+              <div><dt>rol</dt><dd>Full Stack Developer</dd></div>
+              <div><dt>título</dt><dd>Analista Programador · 2026</dd></div>
+              <div><dt>estudios</dt><dd>Ing. Informática · último año</dd></div>
+              <div><dt>experiencia</dt><dd>Freelance · desde 2022</dd></div>
+              <div><dt>práctica</dt><dd>Ayudante · INACAP Valparaíso</dd></div>
+              <div><dt>certificaciones</dt><dd>AWS Cloud Foundations · Ethical Hacking</dd></div>
+              <div><dt>liderazgo</dt><dd>Delegado estudiantil · 2022–2025</dd></div>
+              <div><dt>ubicación</dt><dd>Región de Valparaíso, CL</dd></div>
+              <div><dt>idiomas</dt><dd>ES nativo · EN intermedio</dd></div>
+            </dl>
+            <div class="ficha__señal" aria-hidden="true">
+              <svg viewBox="0 0 240 40" preserveAspectRatio="none"><path id="onda" d="M0 20 H240"/></svg>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Carrusel de bitácora (formación e hitos) -->
+        <div class="bitacora" aria-roledescription="carrusel" aria-label="Bitácora de formación e hitos">
+          <div class="bitacora__cabecera">
+            <h3 class="subtitulo">Bitácora</h3>
+            <div class="controles">
+              <button class="control" type="button" data-bitacora="-1" aria-label="Anterior"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+              <button class="control" type="button" data-bitacora="1" aria-label="Siguiente"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+            </div>
+          </div>
+          <ol class="bitacora__pista" id="bitacora" tabindex="0">
+            <li class="registro">
+              <span class="registro__ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></span>
+              <p class="registro__tipo">experiencia · desde 2022</p>
+              <h4>Desarrollador Full Stack &amp; Consultor TI</h4>
+              <p>Freelance en Valparaíso: sistemas web a medida y automatizaciones con Python (Django, FastAPI), tutorías técnicas y soporte de equipos.</p>
+            </li>
+            <li class="registro">
+              <span class="registro__ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3.5" width="16" height="7" rx="1.5"/><rect x="4" y="13.5" width="16" height="7" rx="1.5"/><path d="M8 7h.01M8 17h.01M12 7h5M12 17h5"/></svg></span>
+              <p class="registro__tipo">práctica · 2026</p>
+              <h4>Ayudante de actividades prácticas</h4>
+              <p>INACAP Sede Valparaíso: apoyo en clases y laboratorios de primer año y acompañamiento en evaluaciones prácticas.</p>
+            </li>
+            <li class="registro">
+              <span class="registro__ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 9 9.5-4.5L21.5 9 12 13.5Z"/><path d="M6.5 11v4.5c1.5 1.5 3.4 2.3 5.5 2.3s4-.8 5.5-2.3V11M21.5 9v5"/></svg></span>
+              <p class="registro__tipo">título profesional · 2026</p>
+              <h4>Analista Programador · titulado</h4>
+              <p>Técnico de Nivel Superior, INACAP Sede Valparaíso.</p>
+            </li>
+            <li class="registro">
+              <span class="registro__ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 4.5-9 4.5-9-4.5Z"/><path d="m3 12 9 4.5 9-4.5" opacity=".7"/><path d="m3 16.5 9 4.5 9-4.5" opacity=".45"/></svg></span>
+              <p class="registro__tipo">en curso · último año</p>
+              <h4>Ingeniería en Informática</h4>
+              <p>INACAP Sede Valparaíso, desde 2022.</p>
+            </li>
+            <li class="registro">
+              <span class="registro__ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10.5a4.5 4.5 0 0 0 .6-8.96A6 6 0 0 0 6.4 10.2 4 4 0 0 0 7 18Z"/><path d="M9 14h6M12 11v6" opacity=".6"/></svg></span>
+              <p class="registro__tipo">especializaciones · 2023–2025</p>
+              <h4>6 especializaciones INACAP</h4>
+              <p>Arquitectura Cloud, Desarrollador Full Stack, Diseño Ágil de Sistemas, Soporte Computacional, Diseño y Gestión de Bases de Datos y Desarrollo de Aplicaciones Básicas.</p>
+            </li>
+            <li class="registro">
+              <span class="registro__ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2 2 4-4"/></svg></span>
+              <p class="registro__tipo">certificaciones</p>
+              <h4>AWS · Ethical Hacking · Biorobótica</h4>
+              <p>AWS Academy Cloud Foundations (2024), Ethical Hacking de Hacker Mentor (2023) y Fundamentals of Biorobotics de P4H Bionics (2023).</p>
+            </li>
+            <li class="registro">
+              <span class="registro__ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h3M13 14h3M8 17h3"/></svg></span>
+              <p class="registro__tipo">innovación · 2023–2024</p>
+              <h4>Proyectos I+E y Feria Cowork</h4>
+              <p>MVPs desarrollados con metodologías ágiles en equipos interdisciplinarios para necesidades reales del territorio.</p>
+            </li>
+            <li class="registro">
+              <span class="registro__ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="8" r="3"/><circle cx="16.5" cy="9" r="2.5"/><path d="M3 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5M14.5 14.2c2.6-.4 5.6.9 6.5 4.8"/></svg></span>
+              <p class="registro__tipo">liderazgo · 2022–2025</p>
+              <h4>Delegado estudiantil</h4>
+              <p>Representante de Ingeniería en Informática en los niveles 1, 5, 6, 7 y 8. Participante del YouthSpeak Forum 2025.</p>
+            </li>
+            <li class="registro">
+              <span class="registro__ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2.5 5 13.5h6l-1 8 8-11h-6Z"/></svg></span>
+              <p class="registro__tipo">open source</p>
+              <h4>Proyectos públicos en GitHub</h4>
+              <p>APIs, infraestructura como código, MVPs web y una app de escritorio con licencia MIT.</p>
+            </li>
+          </ol>
+          <div class="bitacora__barra" aria-hidden="true"><span id="bitacora-barra"></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         RUEDA DE PRESENTACIÓN
+         ================================================================= -->
+    <section id="presentacion" class="seccion seccion--alterna" aria-labelledby="presentacion-titulo">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <p class="seccion__num">03 // habilidades</p>
+          <h2 id="presentacion-titulo" class="titulo">Habilidades técnicas</h2>
+          <p class="seccion__nota">Ocho áreas en las que trabajo. Gira la rueda (arrastra, usa las flechas o haz clic en un sector) para ver el detalle de cada una.</p>
+        </header>
+
+        <div class="rueda" id="rueda">
+          <div class="rueda__lienzo">
+            <svg class="rueda__svg" viewBox="-220 -220 440 440" role="group" aria-label="Rueda de capacidades">
+              <defs>
+                <linearGradient id="sector-activo" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#52D06A"/><stop offset="1" stop-color="#5CFFB0"/>
+                </linearGradient>
+                <radialGradient id="rueda-centro" r=".6">
+                  <stop offset="0" stop-color="#103326"/><stop offset="1" stop-color="#0A0F0F"/>
+                </radialGradient>
+              </defs>
+              <circle r="214" class="rueda__marco"/>
+              <g class="rueda__ticks" id="rueda-ticks"></g>
+              <g class="rueda__giro" id="rueda-giro"></g>
+              <circle r="78" fill="url(#rueda-centro)" class="rueda__nucleo"/>
+              <g class="rueda__centro" id="rueda-centro-ico"></g>
+            </svg>
+            <span class="rueda__puntero" aria-hidden="true"></span>
+          </div>
+
+          <div class="rueda__panel panel-hud" aria-live="polite">
+            <span class="hud-esquinas" aria-hidden="true"></span>
+            <p class="rueda__indice" id="rueda-indice">01 / 08</p>
+            <h3 class="rueda__titulo" id="rueda-titulo">Software</h3>
+            <p class="rueda__texto" id="rueda-texto"></p>
+            <ul class="chapas" id="rueda-chapas"></ul>
+            <p class="rueda__prueba" id="rueda-prueba"></p>
+            <div class="controles">
+              <button class="control" type="button" data-rueda="-1" aria-label="Área anterior"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+              <button class="control control--auto" type="button" id="rueda-auto" aria-pressed="true" aria-label="Pausar giro automático"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4.5" width="4" height="15" rx="1" fill="currentColor" stroke="none"/><rect x="14" y="4.5" width="4" height="15" rx="1" fill="currentColor" stroke="none"/></svg></button>
+              <button class="control" type="button" data-rueda="1" aria-label="Área siguiente"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         PROYECTOS (carrusel 3D)
+         ================================================================= -->
+    <section id="proyectos" class="seccion" aria-labelledby="proyectos-titulo">
+      <div class="contenedor">
+        <header class="seccion__cabecera seccion__cabecera--fila">
+          <div>
+            <p class="seccion__num">04 // proyectos</p>
+            <h2 id="proyectos-titulo" class="titulo">Proyectos destacados</h2>
+          </div>
+          <a class="enlace" href="https://github.com/AGAquest" target="_blank" rel="noopener">Ver todo en GitHub</a>
+        </header>
+      </div>
+
+      <div class="carrusel" id="carrusel" aria-roledescription="carrusel" aria-label="Proyectos">
+        <div class="carrusel__escena">
+          <ul class="carrusel__pista" id="carrusel-pista">
+
+            <li class="proyecto" data-indice="0" aria-roledescription="diapositiva" aria-label="1 de 4">
+              <div class="proyecto__portada"><svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="portada"><rect width="400" height="220" fill="#0A0F0F"/><g stroke="#1E3530" stroke-width=".7" opacity=".7"><path d="M0 0V220"/><path d="M25 0V220"/><path d="M50 0V220"/><path d="M75 0V220"/><path d="M100 0V220"/><path d="M125 0V220"/><path d="M150 0V220"/><path d="M175 0V220"/><path d="M200 0V220"/><path d="M225 0V220"/><path d="M250 0V220"/><path d="M275 0V220"/><path d="M300 0V220"/><path d="M325 0V220"/><path d="M350 0V220"/><path d="M375 0V220"/><path d="M400 0V220"/><path d="M0 0H400"/><path d="M0 25H400"/><path d="M0 50H400"/><path d="M0 75H400"/><path d="M0 100H400"/><path d="M0 125H400"/><path d="M0 150H400"/><path d="M0 175H400"/><path d="M0 200H400"/></g><rect x="40" y="34" width="320" height="28" rx="6" fill="#0F1817" stroke="#1E3530"/><rect x="48" y="41" width="54" height="14" rx="3" fill="#52D06A" fill-opacity=".15" stroke="#52D06A" stroke-width=".8"/><text x="75" y="52" text-anchor="middle" style="font:600 10px 'Fira Code',monospace;fill:#52D06A">GET</text><text x="114" y="52" style="font:500 11px 'Fira Code',monospace;fill:#E8ECEF">/api/tickets/</text><text x="348" y="52" text-anchor="end" style="font:600 11px 'Fira Code',monospace;fill:#52D06A">200</text><rect x="40" y="72" width="320" height="28" rx="6" fill="#0F1817" stroke="#1E3530"/><rect x="48" y="79" width="54" height="14" rx="3" fill="#A7B0B7" fill-opacity=".15" stroke="#A7B0B7" stroke-width=".8"/><text x="75" y="90" text-anchor="middle" style="font:600 10px 'Fira Code',monospace;fill:#A7B0B7">POST</text><text x="114" y="90" style="font:500 11px 'Fira Code',monospace;fill:#E8ECEF">/api/tickets/</text><text x="348" y="90" text-anchor="end" style="font:600 11px 'Fira Code',monospace;fill:#52D06A">201</text><rect x="40" y="110" width="320" height="28" rx="6" fill="#0F1817" stroke="#1E3530"/><rect x="48" y="117" width="54" height="14" rx="3" fill="#52D06A" fill-opacity=".15" stroke="#52D06A" stroke-width=".8"/><text x="75" y="128" text-anchor="middle" style="font:600 10px 'Fira Code',monospace;fill:#52D06A">PATCH</text><text x="114" y="128" style="font:500 11px 'Fira Code',monospace;fill:#E8ECEF">/api/tickets/7/</text><text x="348" y="128" text-anchor="end" style="font:600 11px 'Fira Code',monospace;fill:#52D06A">200</text><rect x="40" y="148" width="320" height="28" rx="6" fill="#0F1817" stroke="#1E3530"/><rect x="48" y="155" width="54" height="14" rx="3" fill="#A7B0B7" fill-opacity=".15" stroke="#A7B0B7" stroke-width=".8"/><text x="75" y="166" text-anchor="middle" style="font:600 10px 'Fira Code',monospace;fill:#A7B0B7">DELETE</text><text x="114" y="166" style="font:500 11px 'Fira Code',monospace;fill:#E8ECEF">/api/tickets/7/</text><text x="348" y="166" text-anchor="end" style="font:600 11px 'Fira Code',monospace;fill:#52D06A">204</text><text x="16" y="206" style="font:500 10px 'Fira Code',monospace;fill:#A7B0B7">django rest framework · render</text><path d="M370 12h18v18M12 190v18h18" fill="none" stroke="#52D06A" stroke-width="2"/></svg></div>
+              <div class="proyecto__cuerpo">
+                <p class="proyecto__tipo">api/rest</p>
+                <h3>API de tickets de soporte</h3>
+                <p>API REST para registrar y seguir tickets con tres estados: pendiente, en proceso y resuelto. El CRUD completo sale de un ViewSet de Django REST Framework, desplegado en Render.</p>
+                <ul class="chapas"><li>Python</li><li>Django</li><li>DRF</li><li>Render</li></ul>
+                <div class="proyecto__links">
+                  <a class="enlace" href="https://github.com/AGAquest/django-api-gestion" target="_blank" rel="noopener">Código</a>
+                  <a class="enlace" href="https://django-api-gestion.onrender.com/api/tickets/" target="_blank" rel="noopener">API en vivo</a>
+                  <a class="enlace" href="#laboratorio">Probar demo</a>
+                </div>
+              </div>
+            </li>
+
+            <li class="proyecto" data-indice="1" aria-roledescription="diapositiva" aria-label="2 de 4">
+              <div class="proyecto__portada"><svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="portada"><rect width="400" height="220" fill="#0A0F0F"/><g stroke="#1E3530" stroke-width=".7" opacity=".7"><path d="M0 0V220"/><path d="M25 0V220"/><path d="M50 0V220"/><path d="M75 0V220"/><path d="M100 0V220"/><path d="M125 0V220"/><path d="M150 0V220"/><path d="M175 0V220"/><path d="M200 0V220"/><path d="M225 0V220"/><path d="M250 0V220"/><path d="M275 0V220"/><path d="M300 0V220"/><path d="M325 0V220"/><path d="M350 0V220"/><path d="M375 0V220"/><path d="M400 0V220"/><path d="M0 0H400"/><path d="M0 25H400"/><path d="M0 50H400"/><path d="M0 75H400"/><path d="M0 100H400"/><path d="M0 125H400"/><path d="M0 150H400"/><path d="M0 175H400"/><path d="M0 200H400"/></g><rect x="60" y="22" width="280" height="166" rx="10" fill="none" stroke="#1F4A3D" stroke-width="1.5"/><rect x="78" y="40" width="244" height="60" rx="8" fill="#0F1817" stroke="#1F4A3D"/><rect x="78" y="112" width="244" height="60" rx="8" fill="#0F1817" stroke="#3A2A3E"/><g fill="none" stroke="#52D06A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(188 58)"><rect x="4" y="3.5" width="16" height="7" rx="1.5"/><rect x="4" y="13.5" width="16" height="7" rx="1.5"/><path d="M8 7h.01M8 17h.01M12 7h5M12 17h5"/></g><g transform="translate(188 130)" stroke="#A7B0B7"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></g><g transform="translate(18 58)"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M11 7 6 16M13 7l5 9M7.2 18h9.6"/></g><path d="M44 70H180" stroke-dasharray="4 4"/><path d="M200 84V126" stroke-dasharray="4 4"/></g><text x="92" y="56" style="font:500 9px 'Fira Code',monospace;fill:#A7B0B7">10.0.1.0/24</text><text x="92" y="128" style="font:500 9px 'Fira Code',monospace;fill:#A7B0B7">10.0.2.0/24</text><text x="16" y="206" style="font:500 10px 'Fira Code',monospace;fill:#A7B0B7">vpc · ec2 · rds · cloudformation</text><path d="M370 12h18v18M12 190v18h18" fill="none" stroke="#52D06A" stroke-width="2"/></svg></div>
+              <div class="proyecto__cuerpo">
+                <p class="proyecto__tipo">cloud/aws</p>
+                <h3>Infraestructura en AWS</h3>
+                <p>Una VPC con subred pública para el servidor y subred privada para la base de datos: los datos nunca quedan expuestos a internet. Definida como código con CloudFormation.</p>
+                <ul class="chapas"><li>VPC</li><li>EC2</li><li>RDS</li><li>CloudFormation</li></ul>
+                <div class="proyecto__links">
+                  <a class="enlace" href="https://github.com/AGAquest/aws-infra-demo" target="_blank" rel="noopener">Código</a>
+                  <button class="enlace" type="button" data-abrir-diagrama>Ver diagrama</button>
+                </div>
+              </div>
+            </li>
+
+            <li class="proyecto" data-indice="2" aria-roledescription="diapositiva" aria-label="3 de 4">
+              <div class="proyecto__portada"><svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="portada"><rect width="400" height="220" fill="#0A0F0F"/><g stroke="#1E3530" stroke-width=".7" opacity=".7"><path d="M0 0V220"/><path d="M25 0V220"/><path d="M50 0V220"/><path d="M75 0V220"/><path d="M100 0V220"/><path d="M125 0V220"/><path d="M150 0V220"/><path d="M175 0V220"/><path d="M200 0V220"/><path d="M225 0V220"/><path d="M250 0V220"/><path d="M275 0V220"/><path d="M300 0V220"/><path d="M325 0V220"/><path d="M350 0V220"/><path d="M375 0V220"/><path d="M400 0V220"/><path d="M0 0H400"/><path d="M0 25H400"/><path d="M0 50H400"/><path d="M0 75H400"/><path d="M0 100H400"/><path d="M0 125H400"/><path d="M0 150H400"/><path d="M0 175H400"/><path d="M0 200H400"/></g><g style="font:500 11px 'Fira Code',monospace"><text x="40" y="44" fill="#A7B0B7">Descargas/</text><text x="56" y="64" fill="#A7B0B7" opacity=".7">factura_oct.pdf</text><text x="56" y="84" fill="#A7B0B7" opacity=".7">certificado.pdf</text><text x="56" y="104" fill="#A7B0B7" opacity=".7">apunte_redes.docx</text><text x="230" y="44" fill="#52D06A">Documentos/</text><text x="246" y="64" fill="#E8ECEF">Facturas/2026/</text><text x="246" y="84" fill="#E8ECEF">Salud/2026/</text><text x="246" y="104" fill="#E8ECEF">Estudios/2026/</text></g><g fill="none" stroke="#52D06A" stroke-width="1.4" stroke-dasharray="3 4"><path d="M170 60 C200 60 205 60 238 60"/><path d="M168 80 C200 80 205 80 238 80"/><path d="M180 100 C205 100 210 100 238 100"/></g><rect x="40" y="128" width="320" height="40" rx="8" fill="#0F1817" stroke="#1E3530"/><text x="56" y="152" style="font:500 11px 'Fira Code',monospace;fill:#52D06A">$ OrganizadorOptimus.exe --simular</text><text x="16" y="206" style="font:500 10px 'Fira Code',monospace;fill:#A7B0B7">python · tkinter · pyinstaller</text><path d="M370 12h18v18M12 190v18h18" fill="none" stroke="#52D06A" stroke-width="2"/></svg></div>
+              <div class="proyecto__cuerpo">
+                <p class="proyecto__tipo">desktop/python</p>
+                <h3>Organizador Optimus</h3>
+                <p>App de escritorio para Windows que ordena el PC: lee el contenido de los documentos y los archiva por persona, categoría y año, sin borrar nunca nada.</p>
+                <ul class="chapas"><li>Python</li><li>Tkinter</li><li>pytest</li><li>PyInstaller</li></ul>
+                <div class="proyecto__links">
+                  <a class="enlace" href="https://github.com/AGAquest/Organizador-Optimus" target="_blank" rel="noopener">Código</a>
+                  <a class="enlace" href="https://github.com/AGAquest/Organizador-Optimus/releases/latest" target="_blank" rel="noopener">Descargar .exe</a>
+                </div>
+              </div>
+            </li>
+
+            <li class="proyecto" data-indice="3" aria-roledescription="diapositiva" aria-label="4 de 4">
+              <div class="proyecto__portada"><svg viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="portada"><rect width="400" height="220" fill="#0A0F0F"/><g stroke="#1E3530" stroke-width=".7" opacity=".7"><path d="M0 0V220"/><path d="M25 0V220"/><path d="M50 0V220"/><path d="M75 0V220"/><path d="M100 0V220"/><path d="M125 0V220"/><path d="M150 0V220"/><path d="M175 0V220"/><path d="M200 0V220"/><path d="M225 0V220"/><path d="M250 0V220"/><path d="M275 0V220"/><path d="M300 0V220"/><path d="M325 0V220"/><path d="M350 0V220"/><path d="M375 0V220"/><path d="M400 0V220"/><path d="M0 0H400"/><path d="M0 25H400"/><path d="M0 50H400"/><path d="M0 75H400"/><path d="M0 100H400"/><path d="M0 125H400"/><path d="M0 150H400"/><path d="M0 175H400"/><path d="M0 200H400"/></g><rect x="60" y="40" width="90" height="50" rx="6" fill="#A7B0B7" fill-opacity="0.04" stroke="#A7B0B7" stroke-width="1.3" stroke-dasharray="4 3"/><text x="105.0" y="69.0" text-anchor="middle" style="font:600 9px Montserrat,Arial,sans-serif;fill:#A7B0B7;letter-spacing:.08em">MESA</text><rect x="160" y="40" width="90" height="50" rx="6" fill="#52D06A" fill-opacity="0.12" stroke="#52D06A" stroke-width="1.3"/><text x="205.0" y="69.0" text-anchor="middle" style="font:600 9px Montserrat,Arial,sans-serif;fill:#52D06A;letter-spacing:.08em">MESA</text><rect x="260" y="40" width="80" height="120" rx="6" fill="#A7B0B7" fill-opacity="0.04" stroke="#A7B0B7" stroke-width="1.3" stroke-dasharray="4 3"/><text x="300.0" y="104.0" text-anchor="middle" style="font:600 9px Montserrat,Arial,sans-serif;fill:#A7B0B7;letter-spacing:.08em">STAND</text><rect x="60" y="100" width="190" height="60" rx="6" fill="#52D06A" fill-opacity="0.12" stroke="#52D06A" stroke-width="1.3"/><text x="155.0" y="134.0" text-anchor="middle" style="font:600 9px Montserrat,Arial,sans-serif;fill:#52D06A;letter-spacing:.08em">SALA DE REUNIONES</text><circle cx="236" cy="54" r="7" fill="#52D06A"/><path d="m232 54 3 3 5-6" fill="none" stroke="#0A0F0F" stroke-width="2"/><text x="16" y="206" style="font:500 10px 'Fira Code',monospace;fill:#A7B0B7">reservas · localStorage</text><path d="M370 12h18v18M12 190v18h18" fill="none" stroke="#52D06A" stroke-width="2"/></svg></div>
+              <div class="proyecto__cuerpo">
+                <p class="proyecto__tipo">mvp/web</p>
+                <h3>CoWork</h3>
+                <p>MVP de reservas de espacios para una feria de emprendimiento: mesa compartida, sala de reuniones o stand. Las reservas se guardan en el navegador con localStorage.</p>
+                <ul class="chapas"><li>JavaScript</li><li>Tailwind</li><li>Agile</li></ul>
+                <div class="proyecto__links">
+                  <a class="enlace" href="https://github.com/AGAquest/mvp-cowork" target="_blank" rel="noopener">Código</a>
+                  <a class="enlace" href="https://agaquest.github.io/mvp-cowork/" target="_blank" rel="noopener">Demo</a>
+                </div>
+              </div>
+            </li>
+
+
+          </ul>
+        </div>
+
+        <div class="carrusel__controles contenedor">
+          <button class="control" type="button" data-carrusel="-1" aria-label="Proyecto anterior"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+          <div class="carrusel__puntos" id="carrusel-puntos" role="tablist" aria-label="Elegir proyecto"></div>
+          <button class="control" type="button" data-carrusel="1" aria-label="Proyecto siguiente"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+        </div>
+        <p class="sr-only" aria-live="polite" id="carrusel-anuncio"></p>
+      </div>
+    </section>
+
+
+    <!-- =================================================================
+         LABORATORIO
+         ================================================================= -->
+    <section id="laboratorio" class="seccion seccion--alterna" aria-labelledby="laboratorio-titulo">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <p class="seccion__num">05 // laboratorio</p>
+          <h2 id="laboratorio-titulo" class="titulo">El laboratorio</h2>
+          <p class="seccion__nota">Dos demos interactivas: una terminal en el navegador y un cliente de la API real desplegada en Render.</p>
+        </header>
+
+        <div class="lab">
+          <div class="consola">
+            <div class="consola__barra">
+              <span class="punto punto--1"></span><span class="punto punto--2"></span><span class="punto punto--3"></span>
+              <span class="consola__nombre">agv@terminal ~ zsh</span>
+            </div>
+            <div id="terminal-salida" class="terminal__salida" role="log" aria-live="polite">
+              <p class="t-ok">AGV.SYS v2.0 · escribe 'ayuda' (o 'help') para ver los comandos.</p>
+            </div>
+            <form class="terminal__entrada" id="terminal-form" autocomplete="off">
+              <label for="terminal-input" class="terminal__prompt"><span class="t-flecha">agv</span><span class="t-ruta">:~$</span></label>
+              <input type="text" id="terminal-input" spellcheck="false" aria-label="Comando de terminal">
+            </form>
+          </div>
+
+          <div class="consola">
+            <div class="consola__barra">
+              <span class="punto punto--1"></span><span class="punto punto--2"></span><span class="punto punto--3"></span>
+              <span class="consola__nombre">demo_crud_api · /api/tickets/</span>
+            </div>
+            <form id="ticket-form" class="api__form" novalidate>
+              <label for="ticket-input" class="sr-only">Título del ticket</label>
+              <input type="text" id="ticket-input" placeholder="Ej: No carga el login" maxlength="150">
+              <button type="submit" class="boton boton--primario boton--chico">POST</button>
+            </form>
+            <p id="api-respuesta" class="api__respuesta" aria-live="polite">Esperando una petición.</p>
+            <ul id="ticket-lista" class="api__lista"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         CONTACTO
+         ================================================================= -->
+    <section id="contacto" class="seccion contacto" aria-labelledby="contacto-titulo">
+      <div class="contenedor">
+        <header class="seccion__cabecera">
+          <p class="seccion__num">06 // contacto</p>
+          <h2 id="contacto-titulo" class="titulo">Contacto</h2>
+          <p class="seccion__nota">Correo, LinkedIn y GitHub.</p>
+        </header>
+        <div class="contacto__grilla">
+          <div>
+            <div class="contacto__vuelo"><svg class="vuelo contacto__logo vuelo--brillo" data-vuelo="horizontal" viewBox="-43.5 600 815.5 274" role="img" aria-label="AGV"><defs><linearGradient id="vc-ab" x1="0" y1="130" x2="0" y2="500" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset=".55" stop-color="#4FD06B"/><stop offset="1" stop-color="#34AE55"/></linearGradient><radialGradient id="vc-af" cx="440" cy="260" r="400" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff"/><stop offset=".42" stop-color="#fff"/><stop offset=".95" stop-color="#fff" stop-opacity="0"/></radialGradient><mask id="vc-am" maskUnits="userSpaceOnUse" x="-700" y="-400" width="2000" height="1400"><rect x="-700" y="-400" width="2000" height="1400" fill="#000"/><rect x="-60" y="-60" width="700" height="650" fill="url(#vc-af)"/></mask><linearGradient id="vc-ls" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#F2F4F6"/><stop offset="1" stop-color="#A9AEB6"/></linearGradient><linearGradient id="vc-lv" x1="0" y1="680" x2="0" y2="793" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7BEA93"/><stop offset="1" stop-color="#36AE57"/></linearGradient></defs><g transform="translate(-27.5 610) scale(0.5) translate(-200 -110)"><g transform="translate(200 110)"><g mask="url(#vc-am)"><g class="vz" data-k="linea" data-o="0.00" data-x="0.62"><path class="vz-tr" pathLength="1" d="M0 145H262" stroke="url(#vc-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M0 145H262" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-0.25s"/></g><g class="vz" data-k="linea" data-o="0.05" data-x="0.68"><path class="vz-tr" pathLength="1" d="M40 212H322" stroke="url(#vc-ab)" stroke-width="10" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M40 212H322" stroke="#D9FBE0" stroke-width="4.0" fill="none" stroke-linecap="round" style="animation-delay:-0.62s"/></g><g class="vz" data-k="linea" data-o="0.10" data-x="0.74"><path class="vz-tr" pathLength="1" d="M110 240H345" stroke="url(#vc-ab)" stroke-width="9" fill="none" stroke-linejoin="round" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M110 240H345" stroke="#D9FBE0" stroke-width="3.6" fill="none" stroke-linecap="round" style="animation-delay:-0.99s"/></g><g class="vz" data-k="linea" data-o="0.15" data-x="0.80"><path class="vz-tr" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="url(#vc-ab)" stroke-width="11" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M20.0 283.0L286.0 283.0Q300.0 283.0 289.3 292.0L107.1 445.0" stroke="#D9FBE0" stroke-width="4.4" fill="none" stroke-linecap="round" style="animation-delay:-1.48s"/></g><g class="vz" data-k="ala" data-o="0.20" data-x="0.30"><path class="vz-tr" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="url(#vc-ab)" stroke-width="26" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D4FADC" stroke-width="8.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M81.5 8.0L395.9 259.5Q424.0 282.0 396.4 305.2L164.5 500.0" stroke="#D9FBE0" stroke-width="10.4" fill="none" stroke-linecap="round" style="animation-delay:-0.00s"/></g><g class="vz" data-k="ala" data-o="0.25" data-x="0.37"><path class="vz-tr" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="url(#vc-ab)" stroke-width="17" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D4FADC" stroke-width="5.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M67.5 26.0L366.6 265.3Q390.0 284.0 367.0 303.3L149.5 486.0" stroke="#D9FBE0" stroke-width="6.8" fill="none" stroke-linecap="round" style="animation-delay:-0.37s"/></g><g class="vz" data-k="ala" data-o="0.30" data-x="0.44"><path class="vz-tr" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="url(#vc-ab)" stroke-width="14" fill="none" stroke-linejoin="round"/><path class="vz-hi" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D4FADC" stroke-width="4.8" fill="none" opacity=".85"/><path class="vz-pulso" pathLength="1" d="M72.5 56.0L339.7 269.8Q360.0 286.0 340.1 302.7L141.0 470.0" stroke="#D9FBE0" stroke-width="5.6" fill="none" stroke-linecap="round" style="animation-delay:-0.74s"/></g><g class="vz" data-k="ala" data-o="0.35" data-x="0.51"><path class="vz-tr" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="url(#vc-ab)" stroke-width="12" fill="none" stroke-linejoin="round"/><path class="vz-pulso" pathLength="1" d="M94.2 96.0L315.8 273.3Q333.0 287.0 316.2 301.2L136.6 452.0" stroke="#D9FBE0" stroke-width="4.8" fill="none" stroke-linecap="round" style="animation-delay:-1.11s"/></g></g><g class="vz" data-k="cuello" data-o="0.44" data-x="0.12"><path class="vz-tr" pathLength="1" d="M350 212L402 163" stroke="url(#vc-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.48" data-x="0.16"><path class="vz-tr" pathLength="1" d="M368 222L422 170" stroke="url(#vc-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.52" data-x="0.20"><path class="vz-tr" pathLength="1" d="M386 232L442 178" stroke="url(#vc-ab)" stroke-width="13"/></g><g class="vz" data-k="cuello" data-o="0.56" data-x="0.24"><path class="vz-tr" pathLength="1" d="M404 242L462 188" stroke="url(#vc-ab)" stroke-width="12"/></g><g class="vz" data-k="cabeza" data-o="0.60" data-x="0.00"><path d="M355 139L464 137L527 186L460 199L357 199L388 168Z" fill="url(#vc-ab)"/><path d="M372 145L460 144L505 180" stroke="#D4FADC" stroke-width="3.5" fill="none" opacity=".85"/></g></g></g><g class="vz" data-k="letra" data-o="0.66" data-x="0.70"><path fill-rule="evenodd" fill="url(#vc-ls)" d="M249 793L318.5 687Q322.4 680.5 329 680.5L338.5 680.5Q344.5 680.5 348 687L412 793L385 793L331 711L278 793Z"/></g><g class="vz" data-k="letra" data-o="0.72" data-x="0.76"><path fill="url(#vc-ls)" d="M467.5 680.5L582 680.5L571.5 708L468 708A23 23 0 0 0 445 731L445 745A23 23 0 0 0 468 768L554 768L554 751.5L483 751.5L496 727.2L581.8 727.2L579.5 793L467.5 793A50 50 0 0 1 417.5 743L417.5 730.5A50 50 0 0 1 467.5 680.5Z"/></g><g class="vz" data-k="letra" data-o="0.78" data-x="0.82"><path fill="url(#vc-lv)" d="M594 680.5L623 680.5L668 762L721.5 680.5L751.5 680.5L692 785Q687 793 677 793L662 793Q654 793 650 786Z"/></g><g class="vz" data-k="tri" data-o="0.90" data-x="0.58"><path fill="#5CDB76" d="M312.5 791L332 757.5L351.5 791Z"/></g></svg></div>
+            <p class="contacto__grande glitch" data-text="¿Conversamos?">¿Conversamos?</p>
+            <p class="contacto__texto">Busco aportar como desarrollador full stack en equipos que construyan software de calidad: web, cloud, datos, móvil o IA. Respondo los correos a la brevedad.</p>
+          </div>
+          <div class="panel-hud contacto__tarjeta">
+            <span class="hud-esquinas" aria-hidden="true"></span>
+            <p class="contacto__etiqueta">canal seguro // correo</p>
+            <a class="contacto__correo" href="mailto:alejandro.aquest@gmail.com">alejandro.aquest@gmail.com</a>
+            <div class="contacto__redes">
+              <a class="boton" href="https://www.linkedin.com/in/alejandro-gonzalez-veliz-2647b3326/" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg> LinkedIn</a>
+              <a class="boton" href="https://github.com/AGAquest" target="_blank" rel="noopener"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg> GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__grilla">
+      <div class="pie__marca">
+        <svg class="pie__logo" aria-label="AGV" role="img"><use href="#sym-logo"/></svg>
+        <p>Alejandro González Veliz</p>
+        <p class="pie__desc">Full Stack Developer · Analista Programador · Arquitectura Cloud</p>
+      </div>
+      <nav class="pie__columna" aria-label="Secciones">
+        <p class="pie__titulo">Secciones</p>
+        <ul>
+          <li><a href="#video">Presentación</a></li>
+          <li><a href="#perfil">Perfil</a></li>
+          <li><a href="#presentacion">Habilidades</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#laboratorio">Laboratorio</a></li>
+        </ul>
+      </nav>
+      <div class="pie__columna">
+        <p class="pie__titulo">Contacto</p>
+        <ul>
+          <li><a href="mailto:alejandro.aquest@gmail.com">alejandro.aquest@gmail.com</a></li>
+          <li><a href="https://www.linkedin.com/in/alejandro-gonzalez-veliz-2647b3326/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/AGAquest" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="contenedor pie__base">
+      <p>© <span id="anio">2026</span> Alejandro González Veliz · AGV</p>
+      <p><a href="https://github.com/AGAquest/Portafolio" target="_blank" rel="noopener">Código fuente</a></p>
+    </div>
+  </footer>
+
+  <dialog id="dialogo-diagrama" class="dialogo" aria-labelledby="dialogo-titulo">
+    <div class="dialogo__cabecera">
+      <h2 id="dialogo-titulo">arquitectura_aws.svg</h2>
+      <button type="button" class="dialogo__cerrar" data-cerrar-dialogo aria-label="Cerrar">✕</button>
+    </div>
+    <div class="dialogo__cuerpo"><svg viewBox="0 0 640 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="aws-dlg-t aws-dlg-d">
+  <title id="aws-dlg-t">Arquitectura AWS</title>
+  <desc id="aws-dlg-d">VPC 10.0.0.0/16 en la zona us-east-1a. Subred pública 10.0.1.0/24 con el servidor EC2, enlazada a un gateway de internet. Subred privada 10.0.2.0/24 con la base de datos RDS, solo accesible desde el servidor.</desc>
+  <defs>
+    <marker id="aws-dlg-f" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10Z" fill="#52D06A"/>
+    </marker>
+    <pattern id="aws-dlg-grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#1E3530" stroke-width=".6" opacity=".5"/>
+    </pattern>
+    <style>
+      .d-t{font:600 12px Montserrat,Arial,sans-serif;fill:#E8ECEF;letter-spacing:.04em}
+      .d-s{font:500 11px "Fira Code",monospace;fill:#A7B0B7}
+      .d-n{font:600 12px Montserrat,Arial,sans-serif;fill:#E8ECEF}
+      .d-c{font:500 10px "Fira Code",monospace;fill:#52D06A}
+      .d-flujo{stroke-dasharray:6 6;animation:d-mov 1.2s linear infinite}
+      @keyframes d-mov{to{stroke-dashoffset:-12}}
+      @media (prefers-reduced-motion:reduce){.d-flujo{animation:none}}
+    </style>
+  </defs>
+  <rect width="640" height="520" rx="14" fill="#0A0F0F"/>
+  <rect width="640" height="520" rx="14" fill="url(#aws-dlg-grid)"/>
+  <rect x="130" y="24" width="486" height="472" rx="10" fill="none" stroke="#1F4A3D" stroke-width="1.6"/><rect x="130" y="24" width="486" height="26" rx="10" fill="#1F4A3D" fill-opacity=".35"/><rect x="140" y="34" width="6" height="6" fill="#52D06A"/><text x="154" y="42" class="d-t">VPC · MainVPC</text><text x="604" y="42" class="d-s" text-anchor="end">10.0.0.0/16</text>
+  <rect x="150" y="64" width="446" height="412" rx="10" fill="none" stroke="#1E3530" stroke-width="1.6" stroke-dasharray="6 5"/><rect x="150" y="64" width="446" height="26" rx="10" fill="#1E3530" fill-opacity=".35"/><rect x="160" y="74" width="6" height="6" fill="#52D06A"/><text x="174" y="82" class="d-t">Zona de disponibilidad</text><text x="584" y="82" class="d-s" text-anchor="end">us-east-1a</text>
+  <rect x="172" y="104" width="402" height="160" rx="10" fill="none" stroke="#1F4A3D" stroke-width="1.6"/><rect x="172" y="104" width="402" height="26" rx="10" fill="#1F4A3D" fill-opacity=".35"/><rect x="182" y="114" width="6" height="6" fill="#52D06A"/><text x="196" y="122" class="d-t">Subred pública</text><text x="562" y="122" class="d-s" text-anchor="end">10.0.1.0/24</text>
+  <rect x="172" y="300" width="402" height="150" rx="10" fill="none" stroke="#3A2A3E" stroke-width="1.6"/><rect x="172" y="300" width="402" height="26" rx="10" fill="#3A2A3E" fill-opacity=".35"/><rect x="182" y="310" width="6" height="6" fill="#A7B0B7"/><text x="196" y="318" class="d-t">Subred privada</text><text x="562" y="318" class="d-s" text-anchor="end">10.0.2.0/24</text>
+  <g transform="translate(30 154)"><rect width="60" height="60" rx="12" fill="#0F1817" stroke="#52D06A" stroke-width="1.8"/><g transform="translate(14 14) scale(1.35)" fill="none" stroke="#52D06A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M11 7 6 16M13 7l5 9M7.2 18h9.6"/></g></g><text x="60" y="232" class="d-n" text-anchor="middle">Gateway</text>
+  <g transform="translate(300 154)"><rect width="60" height="60" rx="12" fill="#0F1817" stroke="#52D06A" stroke-width="1.8"/><g transform="translate(14 14) scale(1.35)" fill="none" stroke="#52D06A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3.5" width="16" height="7" rx="1.5"/><rect x="4" y="13.5" width="16" height="7" rx="1.5"/><path d="M8 7h.01M8 17h.01M12 7h5M12 17h5"/></g></g><text x="330" y="232" class="d-n" text-anchor="middle">EC2 · Servidor</text>
+  <g transform="translate(470 154)"><rect width="60" height="60" rx="12" fill="#0F1817" stroke="#A7B0B7" stroke-width="1.8"/><g transform="translate(14 14) scale(1.35)" fill="none" stroke="#A7B0B7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.1 7.5 9.5 4.3-1.4 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2 2 4-4"/></g></g><text x="500" y="232" class="d-n" text-anchor="middle">Grupo de seguridad</text>
+  <g transform="translate(300 348)"><rect width="60" height="60" rx="12" fill="#0F1817" stroke="#52D06A" stroke-width="1.8"/><g transform="translate(14 14) scale(1.35)" fill="none" stroke="#52D06A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.5"/><path d="M4.5 5.5v13c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5v-13M4.5 12c0 1.4 3.4 2.5 7.5 2.5s7.5-1.1 7.5-2.5"/></g></g><text x="330" y="426" class="d-n" text-anchor="middle">RDS · Base de datos</text>
+  <g fill="none" stroke="#52D06A" stroke-width="2" marker-end="url(#aws-dlg-f)">
+    <path class="d-flujo" d="M92 176 H294"/>
+    <path class="d-flujo" d="M366 184 H464"/>
+    <path class="d-flujo" d="M330 216 V340"/>
+  </g>
+  <g fill="none" stroke="#A7B0B7" stroke-width="1.6" marker-end="url(#aws-dlg-f)" opacity=".8">
+    <path class="d-flujo" d="M294 194 C220 196 160 210 96 198"/>
+  </g>
+  <text x="196" y="168" class="d-c" text-anchor="middle">HTTP :80 / :443</text>
+  <text x="342" y="292" class="d-c">SQL · solo desde EC2</text>
+  <text x="196" y="222" class="d-c" text-anchor="middle" fill="#A7B0B7">respuesta</text>
+  <text x="500" y="250" class="d-c" text-anchor="middle">reglas de entrada</text>
+  <rect x="24" y="300" width="88" height="92" rx="10" fill="#0F1817" stroke="#1E3530"/>
+  <text x="68" y="324" class="d-s" text-anchor="middle">internet</text>
+  <path d="M68 334 V292 C68 260 68 240 60 222" fill="none" stroke="#1E3530" stroke-width="1.6" stroke-dasharray="3 4"/>
+  <g transform="translate(50 338)" fill="none" stroke="#A7B0B7" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 18h10.5a4.5 4.5 0 0 0 .6-8.96A6 6 0 0 0 6.4 10.2 4 4 0 0 0 7 18Z"/><path d="M9 14h6M12 11v6" opacity=".6"/></g>
+  <text x="68" y="380" class="d-s" text-anchor="middle">usuarios</text>
+</svg></div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
